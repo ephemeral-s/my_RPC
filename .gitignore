@@ -1,0 +1,33 @@
+# ===== 构建产物 =====
+build/
+
+# 编译中间文件
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.d
+*.exe
+
+# makefile 构建出的可执行文件
+demo/*/server
+demo/*/client
+source/test/*/server
+source/test/*/client
+
+# 第三方源码包（muduo 源码）
+third/*.zip
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 工具配置 =====
+.claude/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
